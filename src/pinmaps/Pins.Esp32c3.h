@@ -20,7 +20,7 @@
 #endif
 
 #ifndef LED_STATUS_PIN
-  #define LED_STATUS_PIN     0
+  #define LED_STATUS_PIN     3
 #endif
 
 #define BOOT0_PIN            OFF // to Boot0 of STM32 etc. (no swapped serial if active)
@@ -28,10 +28,10 @@
 #define ETHERNET_RESET_PIN   OFF // pin# for controlling the reset of W5500 so it comes up properly
 #define SD_CARD_CS_PIN       OFF // pin 4 to CS for SD adapter on Arduino Ethernet Shield
 
-#define AXIS1_ENCODER_A_PIN    3 // pin# for Axis1 encoder, for A or CW  or MA/CLK
-#define AXIS1_ENCODER_B_PIN    4 // pin# for Axis1 encoder, for B or CCW or SLO
-#define AXIS2_ENCODER_A_PIN    5 // pin# for Axis2 encoder, for A or CW  or MA/CLK
-#define AXIS2_ENCODER_B_PIN    6 // pin# for Axis2 encoder, for B or CCW or SLO
+#define AXIS1_ENCODER_A_PIN  OFF // pin# for Axis1 encoder, for A or CW  or MA/CLK
+#define AXIS1_ENCODER_B_PIN  OFF // pin# for Axis1 encoder, for B or CCW or SLO
+#define AXIS2_ENCODER_A_PIN  OFF // pin# for Axis2 encoder, for A or CW  or MA/CLK
+#define AXIS2_ENCODER_B_PIN  OFF // pin# for Axis2 encoder, for B or CCW or SLO
 
 #if AXIS1_ENCODER == OFF || AXIS2_ENCODER == OFF
   #define VGPIO_PIN_0        AXIS1_ENCODER_A_PIN
