@@ -30,8 +30,8 @@
 
 #define AXIS1_ENCODER_A_PIN  OFF // pin# for Axis1 encoder, for A or CW  or MA/CLK
 #define AXIS1_ENCODER_B_PIN  OFF // pin# for Axis1 encoder, for B or CCW or SLO
-#define AXIS2_ENCODER_A_PIN  OFF // pin# for Axis1 encoder, for A or CW  or MA/CLK
-#define AXIS2_ENCODER_B_PIN  OFF // pin# for Axis1 encoder, for B or CCW or SLO
+#define AXIS2_ENCODER_A_PIN  OFF // pin# for Axis2 encoder, for A or CW  or MA/CLK
+#define AXIS2_ENCODER_B_PIN  OFF // pin# for Axis2 encoder, for B or CCW or SLO
 
 #if AXIS1_ENCODER == OFF || AXIS2_ENCODER == OFF
   #define VGPIO_PIN_0        AXIS1_ENCODER_A_PIN
